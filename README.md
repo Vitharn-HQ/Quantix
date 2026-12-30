@@ -1,21 +1,15 @@
-# Quantix | Algo Trading Simulator
-> A Vitarn-HQ Project Factory Production
+# Quantix — Vitharn Labs prototype
 
-![FinTech Dashboard](https://img.shields.io/badge/UI-Pro_Dark_Trading-indigo)
-![AI-Powered](https://img.shields.io/badge/AI-Market_Inference-blue)
-![Project Type](https://img.shields.io/badge/Category-FinTech-green)
+> Trading simulation. This is not a production service.
 
-## 🌟 Introduction
-Quantix is a professional-grade trading simulator built for the next generation of financial engineers. It provides a real-time, risk-free environment to practice market analysis and algorithmic trading with AI-driven insights.
+## Run the isolated UI
 
-## 📁 Project Structure
-- `code/backend/`: Real-time market data simulator (FastAPI).
-- `code/frontend/`: High-performance trading dashboard (React).
-- `docs/`: Technical specifications and financial literacy reports.
+```sh
+cd code/frontend
+npm install --ignore-scripts
+npm run dev -- --host 127.0.0.1
+# Build
+npm run build
+```
 
-## 🚀 Quick Start
-1. Start the market engine: `cd code/backend && python main.py`
-2. Start the Quantix terminal: `cd code/frontend && npm run dev`
-
----
-© 2026 Vitarn-HQ. All rights reserved.
+See [audit findings](docs/Labs-Audit.md) for actual implemented capabilities, limits and test evidence. Original design intent remains under docs/Abstract.md. Backend examples, where present, are not required for the browser prototype and are not authorized for production use.
